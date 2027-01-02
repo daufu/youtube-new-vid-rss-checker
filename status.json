@@ -1,57 +1,57 @@
 [
   {
     "channel_name": "a_ma",
-    "retrieved_time": "2027-01-01T19:09:11.022634+00:00",
+    "retrieved_time": "2027-01-02T00:52:31.167403+00:00",
     "new_video_count": 0
   },
   {
     "channel_name": "haha_travel",
-    "retrieved_time": "2027-01-01T19:09:13.610050+00:00",
+    "retrieved_time": "2027-01-02T00:52:34.505048+00:00",
     "new_video_count": 0
   },
   {
     "channel_name": "Laos_SiuChan",
-    "retrieved_time": "2027-01-01T19:09:16.663884+00:00",
+    "retrieved_time": "2027-01-02T00:52:38.434721+00:00",
     "new_video_count": 0
   },
   {
     "channel_name": "Laos_10years",
-    "retrieved_time": "2027-01-01T19:09:20.304695+00:00",
-    "new_video_count": 0
+    "retrieved_time": "2027-01-02T00:52:42.139441+00:00",
+    "new_video_count": 1
   },
   {
     "channel_name": "datouxiaotou",
-    "retrieved_time": "2027-01-01T19:09:22.815478+00:00",
+    "retrieved_time": "2027-01-02T00:52:45.076165+00:00",
     "new_video_count": 0
   },
   {
     "channel_name": "cnyifanma",
-    "retrieved_time": "2027-01-01T19:09:25.968326+00:00",
+    "retrieved_time": "2027-01-02T00:52:48.776272+00:00",
     "new_video_count": 0
   },
   {
     "channel_name": "liuweiyuan",
-    "retrieved_time": "2027-01-01T19:09:28.223922+00:00",
+    "retrieved_time": "2027-01-02T00:52:51.745122+00:00",
     "new_video_count": 0
   },
   {
     "channel_name": "zhuoyueqiongyouji",
-    "retrieved_time": "2027-01-01T19:09:31.600187+00:00",
+    "retrieved_time": "2027-01-02T00:52:55.848418+00:00",
     "new_video_count": 0
   },
   {
     "channel_name": "NaJieandYuGuo",
-    "retrieved_time": "2027-01-01T19:09:35.607106+00:00",
+    "retrieved_time": "2027-01-02T00:52:58.142724+00:00",
     "new_video_count": 0
   },
   {
     "channel_name": "ALianYiJiaZaiNongCun",
-    "retrieved_time": "2027-01-01T19:09:39.375940+00:00",
+    "retrieved_time": "2027-01-02T00:53:02.459382+00:00",
     "new_video_count": 0
   },
   {
     "channel_name": "drunkardlee",
-    "retrieved_time": "2027-01-01T19:09:43.579207+00:00",
+    "retrieved_time": "2027-01-02T00:53:05.714071+00:00",
     "new_video_count": 0
   }
 ]
